@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MSTest" Version="4.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
+  </ItemGroup>
+
+  <!-- Referencias solo para que los ensamblados se copien a la salida; el Client se revisa leyendo su .csproj -->
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\KontrolBot.Contracts\KontrolBot.Contracts.csproj" />
+    <ProjectReference Include="..\..\src\KontrolBot.Domain\KontrolBot.Domain.csproj" />
+    <ProjectReference Include="..\..\src\KontrolBot.Application\KontrolBot.Application.csproj" />
+    <ProjectReference Include="..\..\src\KontrolBot.Infrastructure\KontrolBot.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\KontrolBot.Api\KontrolBot.Api.csproj" />
+  </ItemGroup>
+
+</Project>
